@@ -1,0 +1,8 @@
+beautifulsoup4
+requests
+flask
+spacy
+pandas
+networkx
+plotly
+neo4j
